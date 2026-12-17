@@ -191,7 +191,7 @@ export class WsListener<TSpyEvents> {
     for (let index = 0; index < this.trackers.length; index++) {
       const tracker = this.trackers[index];
       if (this.trackerMatchMessage(tracker, message)) {
-        this.trackers = this.trackers.splice(index, 1);
+        this.trackers.splice(index, 1);
         return true;
       }
     }
