@@ -90,5 +90,6 @@ When first setting up ServerlessSpy for a new account it can take a couple of mi
 
 # Contributors (alphabetical)
  - [Corentin Doue](https://github.com/CorentinDoue)
+ - [Jag Reehal](https://github.com/jagreehal)
  - [Ricardo](https://github.com/cino)
  - ⭐⭐⭐ place for your name ⭐⭐⭐
